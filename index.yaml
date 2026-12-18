@@ -2639,6 +2639,20 @@ entries:
     version: 1.0.0
   sss:
   - apiVersion: v2
+    appVersion: 0.0.3
+    created: "2026-12-18T15:13:13.50817271Z"
+    description: Simple Storage Service (SSS) Helm Chart
+    digest: 2d44b2be0b472f014881a5ac9170ffaf88dbf18e3c73ec463d827aa1a0eebeb2
+    maintainers:
+    - email: pgodey@radiantlogic.com
+      name: pgodey
+      url: https://www.radiantlogic.com
+    name: sss
+    type: application
+    urls:
+    - https://github.com/radiantlogic-devops/helm-charts/releases/download/sss-0.0.3/sss-0.0.3.tgz
+    version: 0.0.3
+  - apiVersion: v2
     appVersion: 0.0.1
     created: "2025-12-20T16:45:23.088562353Z"
     description: Simple Storage Service (SSS) Helm Chart
@@ -2694,4 +2708,4 @@ entries:
     urls:
     - https://github.com/radiantlogic-devops/helm-charts/releases/download/sss-0.0.1-alpha.1/sss-0.0.1-alpha.1.tgz
     version: 0.0.1-alpha.1
-generated: "2026-12-10T20:49:16.09336858Z"
+generated: "2026-12-18T15:13:13.508310715Z"
